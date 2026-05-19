@@ -14,3 +14,18 @@
 #taskInput:focus {
     border-color: #28a745;
 }
+#taskList {
+    margin-top: 20px;
+    width: 300px;
+}
+
+li {
+    background: #ffffff;
+    border-left: 5px solid #28a745;
+    padding: 12px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
