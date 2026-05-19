@@ -4,12 +4,15 @@ const taskList = document.getElementById('taskList');
 
 addBtn.addEventListener('click', function() {
     const taskText = taskInput.value;
-
-    if (taskText !== "") { 
+    if (taskText !== "") {
         const li = document.createElement('li');
-        li.textContent = taskText;
+        li.innerHTML = `${taskText} <button class="delete-btn">Xóa</button>`;
+
+        li.querySelector('.delete-btn').onclick = function() {
+            li.remove();
+        };
+
         taskList.appendChild(li);
-        
         taskInput.value = "";
     }
 });
